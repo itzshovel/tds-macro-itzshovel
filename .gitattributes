@@ -1,0 +1,10 @@
+# Store and check out every file byte for byte. The macro ships a mix of LF and
+# CRLF files and both are intentional, so no line-ending conversion anywhere.
+* -text
+
+# Skip diffing these too.
+*.dll binary
+*.exe binary
+*.ico binary
+*.png binary
+*.zip binary

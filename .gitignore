@@ -1,0 +1,11 @@
+# Local editor and macro backups
+*.bak
+*.bak2
+
+# Runtime state (the macro keeps settings under %AppData%\Ultimate_Macro)
+*.log
+Settings.tds
+state.ini
+
+# Release staging
+dist/
